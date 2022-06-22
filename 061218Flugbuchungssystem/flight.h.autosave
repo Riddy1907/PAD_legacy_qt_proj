@@ -1,0 +1,38 @@
+#ifndef FLIGHT_H
+#define FLIGHT_H
+
+#include <iostream>
+#include <vector>
+#include <string>
+
+
+using namespace std;
+
+class Flight
+{
+public:
+    Flight();
+    
+    void book();
+    void book_with_preference();
+    int F_p_book();
+    int G_p_book();
+    void M_p_book();
+    
+    void cancel();
+    void show_bookings();
+    
+    char spalte_to_char(int);
+    int char_to_spalte(char);
+
+    //Getter:
+    int getPassagier_cnt() const;
+
+private:
+    string seats[7][23];
+    int reihe_cnt , spalte_cnt ;
+    int passagier_cnt;
+
+};
+
+#endif // FLIGHT_H
