@@ -1,0 +1,9 @@
+H123456|Helmut Rahn|8.5
+F736251|Joe DiMaggio|3.0|20160630
+G635241|Margaret Thatcher
+A524352|Marie Curie
+F635242|Michelle Pfeiffer|3.5|20160930
+G524353|Simone de Beauvoir
+H342562|Enrico Fermi|7.0
+A987654|Albert Camus
+G234567|Enrico Fermi
